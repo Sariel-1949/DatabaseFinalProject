@@ -1,0 +1,7 @@
+#Requirment analysis
+- We have students, club advisors, clubs, club memberships, activities, activity registrations.
+- An advisor can supervise many clubs; a club has exactly one advisor.
+- A club can host many activities; each activity belongs to one club.
+- A student may join multiple clubs; a club has many students.
+- A student can register for many activities; an activity can have many registered students (capped by max participants).
+- A student’s registration cannot be accepted if the activity is full.
